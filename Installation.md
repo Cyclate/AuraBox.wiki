@@ -32,4 +32,4 @@ AuraBox is a userscript, so you need a userscript manager to run it. We recommen
 
 <img width="1722" height="196" alt="image" src="https://github.com/user-attachments/assets/5bb5c2bb-11ac-46f3-bd26-b150daee0973" />
 
-AuraBox is now installed. For steps on how to use AuraBox, see the [Usage Guide]().
+AuraBox is now installed. For steps on how to use AuraBox, see the [Usage Guide](Usage).
