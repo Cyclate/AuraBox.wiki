@@ -1,5 +1,5 @@
 # Prerequisites
-AuraBox is a userscript, so you need a userscript manager to run it. We recommend **Tampermonkey** ([Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)).
+AuraBox is a userscript, so you need a userscript manager to run it. We recommend Tampermonkey ([Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)).
 
 # AuraBox Installation
 1. Download the latest `aurabox.js` from the [AuraBox releases page](https://github.com/Cyclate/AuraBox/releases/).
