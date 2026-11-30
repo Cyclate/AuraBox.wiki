@@ -1,0 +1,2 @@
+1. Install Tampermonkey from the [chrome web store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en).
+2. Follow steps to [enable developer mode](tampermonkey.net/faq.php?q=Q209&version=5.5.1&ext=dhdg&updated=true).
